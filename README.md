@@ -1,6 +1,6 @@
 ### Michaela Liegertová
 
-I'm an interdisciplinary biologist (PhD in cell and developmental biology) and Vice-Dean at the Faculty of Science, UJEP, also working with IMG and IBT of the Czech Academy of Sciences and with ELIXIR-CZ. The ground I stand on is extracellular vesicles, genomics, and metabolic and reproductive disease.
+I'm an interdisciplinary biologist (PhD in cell and developmental biology) at the Faculty of Science, UJEP, also working with IMG and IBT of the Czech Academy of Sciences and with ELIXIR-CZ. The ground I stand on is extracellular vesicles, genomics, and metabolic and reproductive disease.
 
 Since early 2023, frontier and multi-agent AI has been part of my daily practice: mining literature and databases, re-analysing public data, building pipelines, and testing what current models can and can't be trusted with.
 
