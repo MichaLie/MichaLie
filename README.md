@@ -8,9 +8,9 @@ Since early 2023, I’ve worked daily with frontier models and teams of AI agent
 
 **Which tool fits my research, and can I trust the result?**
 
-[AI for Science](https://michalie.github.io/) brings together three indexes I curate. Browse [biological foundation models](https://michalie.github.io/bio-foundation-models-wiki/), [autonomous science agents](https://michalie.github.io/autonomous-stem-agents-wiki/) or [coding and data agents](https://michalie.github.io/research-coding-agents-wiki/).
+[AI for Science](https://michalie.github.io/) lets you search across three indexes I curate, or browse [biological foundation models](https://michalie.github.io/bio-foundation-models-wiki/), [autonomous science agents](https://michalie.github.io/autonomous-stem-agents-wiki/) and [coding and data agents](https://michalie.github.io/research-coding-agents-wiki/) directly.
 
-- [Research Tool Navigator](https://michalie.github.io/research-tool-navigator/) · Start with a question in your own words. Compare tools in your coding agent, or [follow a fictional ALS consultation](https://michalie.github.io/research-tool-navigator/als-example.html).
+- [Research Tool Navigator](https://michalie.github.io/research-tool-navigator/) · Start with a question in your own words. Search in your browser, compare tools in a coding agent, or [follow a fictional ALS consultation](https://michalie.github.io/research-tool-navigator/als-example.html).
 - [Life Science Benchmarks](https://michalie.github.io/life-science-benchmarks/) · Two methods label cells with 99% accuracy. Did either find the ten rare cells you care about? Compare results or [find a test for your own tool](https://michalie.github.io/life-science-benchmarks/test.html).
 - [Agent Risk Atlas](https://michalie.github.io/agent-risk-atlas/) · Where can research with AI agents go wrong, and who’s in a position to catch the mistake?
 
@@ -23,7 +23,7 @@ Since early 2023, I’ve worked daily with frontier models and teams of AI agent
 
 **AI in science and policy**
 
-- [Publishing Under AI](https://michalie.github.io/publishing-under-ai/) · What’s changing in scientific writing and peer review, with sources you can check.
+- [Publishing Under AI](https://michalie.github.io/publishing-under-ai/) · What’s changing in scientific writing and peer review, with sources you can check, plus deep dives on [peer review](https://michalie.github.io/publishing-under-ai/peer-review.html) and [AI audits](https://michalie.github.io/publishing-under-ai/audits.html).
 - [Journal AI policies](https://michalie.github.io/journal-ai-policies/) · What publishers and research ethics bodies say about generative AI.
 - [AI Environmental Footprint](https://michalie.github.io/ai-environmental-footprint/) · The energy, water and materials behind AI use. In English and [Czech](https://michalie.github.io/ai-environmental-footprint/cs.html).
 
